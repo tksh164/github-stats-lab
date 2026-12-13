@@ -4,7 +4,7 @@
 | ---- | ---- | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | [Alter](https://github.com/tksh164/alter-rdp-client) | Alter is a remote desktop client application. | C# | 20 | 3 | 1 | 41 | 18 | 514 |
 | [Displayscope](https://github.com/tksh164/displayscope) | 🔭 Displayscope enables to use the apps on the out of sight screen. | TypeScript | 22 | 3 | 2 | 32 | 16 | 3993 |
-| [AppUserModelID Stopgap Tools](https://github.com/tksh164/aumid-stopgap-tools) | The AppUserModelID Stopgap Tools allow you to pin the same application with different parameters and control their grouping on the taskbar. | C++ | 37 | 3 | 1 | 54 | 27 | 439 |
+| [AppUserModelID Stopgap Tools](https://github.com/tksh164/aumid-stopgap-tools) | The AppUserModelID Stopgap Tools allow you to pin the same application with different parameters and control their grouping on the taskbar. | C++ | 37 | 3 | 1 | 54 | 27 | 440 |
 | [HCI Lab](https://github.com/tksh164/hci-lab) | The HCI Lab provides a plain Azure Local & Windows Server 2025/2022 HCI lab environment on Azure with reasonable preparation time & cost. | PowerShell | 7 | 2 | 2 | 68 | 62 | Azure Local: 98 <br/> WS HCI: 54 <br/> Total: 154 |
 
 - :speech_balloon: - Description of the repository.
@@ -47,7 +47,7 @@
 - :telescope: The watching count of the repository: 1
 - :eyes: The total views in last 14 days of the repository: 54
 - :bust_in_silhouette: The unique visitors in last 14 days of the respository: 27
-- :arrow_down: The total download count so far of the released assets of the repository: 439
+- :arrow_down: The total download count so far of the released assets of the repository: 440
 
 ## [HCI Lab](https://github.com/tksh164/hci-lab)
 
