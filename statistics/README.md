@@ -2,10 +2,10 @@
 
 | Repository | :speech_balloon: | :page_with_curl: | :star: | :trident: | :telescope: | :eyes: | :bust_in_silhouette: | :arrow_down: |
 | ---- | ---- | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| [Alter](https://github.com/tksh164/alter-rdp-client) | Alter is a remote desktop client application. | C# | 21 | 3 | 1 | 19 | 16 | 517 |
-| [Displayscope](https://github.com/tksh164/displayscope) | 🔭 Displayscope enables to use the apps on the out of sight screen. | TypeScript | 22 | 2 | 2 | 12 | 9 | 3999 |
+| [Alter](https://github.com/tksh164/alter-rdp-client) | Alter is a remote desktop client application. | C# | 21 | 3 | 1 | 23 | 15 | 517 |
+| [Displayscope](https://github.com/tksh164/displayscope) | 🔭 Displayscope enables to use the apps on the out of sight screen. | TypeScript | 22 | 2 | 2 | 12 | 9 | 4000 |
 | [AppUserModelID Stopgap Tools](https://github.com/tksh164/aumid-stopgap-tools) | The AppUserModelID Stopgap Tools allow you to pin the same application with different parameters and control their grouping on the taskbar. | C++ | 38 | 3 | 1 | 16 | 10 | 445 |
-| [HCI Lab](https://github.com/tksh164/hci-lab) | The HCI Lab provides a plain Azure Local & Windows Server 2025/2022 HCI lab environment on Azure with reasonable preparation time & cost. | PowerShell | 7 | 2 | 2 | 94 | 23 | Azure Local: 114 <br/> WS HCI: 71 <br/> Total: 187 |
+| [HCI Lab](https://github.com/tksh164/hci-lab) | The HCI Lab provides a plain Azure Local & Windows Server 2025/2022 HCI lab environment on Azure with reasonable preparation time & cost. | PowerShell | 7 | 2 | 2 | 94 | 21 | Azure Local: 114 <br/> WS HCI: 71 <br/> Total: 187 |
 
 - :speech_balloon: - Description of the repository.
 - :page_with_curl: - The main language of the repository.
@@ -23,8 +23,8 @@
 - :star: The star count of the repository: 21
 - :trident: The fork count of the respository: 3
 - :telescope: The watching count of the repository: 1
-- :eyes: The total views in last 14 days of the repository: 19
-- :bust_in_silhouette: The unique visitors in last 14 days of the respository: 16
+- :eyes: The total views in last 14 days of the repository: 23
+- :bust_in_silhouette: The unique visitors in last 14 days of the respository: 15
 - :arrow_down: The total download count so far of the released assets of the repository: 517
 
 ## [Displayscope](https://github.com/tksh164/displayscope)
@@ -36,7 +36,7 @@
 - :telescope: The watching count of the repository: 2
 - :eyes: The total views in last 14 days of the repository: 12
 - :bust_in_silhouette: The unique visitors in last 14 days of the respository: 9
-- :arrow_down: The total download count so far of the released assets of the repository: 3999
+- :arrow_down: The total download count so far of the released assets of the repository: 4000
 
 ## [AppUserModelID Stopgap Tools](https://github.com/tksh164/aumid-stopgap-tools)
 
@@ -57,7 +57,7 @@
 - :trident: The fork count of the respository: 2
 - :telescope: The watching count of the repository: 2
 - :eyes: The total views in last 14 days of the repository: 94
-- :bust_in_silhouette: The unique visitors in last 14 days of the respository: 23
+- :bust_in_silhouette: The unique visitors in last 14 days of the respository: 21
 - :arrow_down: The total download count so far of the released assets of the repository: 
     - Total: 187
     - Azure Local: 114
